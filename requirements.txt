@@ -1,0 +1,12 @@
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0
+baostock>=0.9.4
+
+# Web 界面（Streamlit Community Cloud 会自动按本文件安装）
+# Streamlit 1.68 需要 Python >= 3.11；部署时请选择 Python 3.12。
+streamlit==1.68.0
+plotly==7.2.0
+
+# 可选：直接对 Parquet 跑 SQL（README 有示例，不装也不影响回测/网页）
+# duckdb>=0.10
